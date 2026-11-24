@@ -1,0 +1,17 @@
+while True:
+    fun =input("choose (*,+,-,/) or q to quit")
+    if fun=="q":
+        break
+    a = float(input('enter any no.'))
+    b =float(input('enter any no.'))
+    if fun == '*':
+        print(a*b)
+    elif fun =='+':
+         print (a+b) 
+    elif fun =='-':
+        print(a-b)
+    elif fun =='/':
+        if b == 0:
+            print('inputed values cannot be divided')
+        else:print(a/b)
+
